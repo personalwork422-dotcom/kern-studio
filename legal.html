@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal and colophon — KERN</title>
+<meta name="description" content="Privacy, terms and colophon for the KERN studio site.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e7e2d8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+</head>
+<body>
+<a class="skip" href="#legal-main">Skip to content</a>
+
+<header class="nav nav--solid">
+  <div class="nav__inner">
+    <a class="brand" href="index.html" aria-label="KERN, back to the home page">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>KERN</span>
+      <span class="brand__sub" aria-hidden="true">studio</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="index.html#studio">Studio</a>
+      <a class="nav__link" href="index.html#work">Work</a>
+      <a class="nav__link" href="index.html#process">Process</a>
+      <a class="nav__link" href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal" id="legal-main">
+  <div class="container">
+    <div class="section__head">
+      <p class="section__label eyebrow">Legal</p>
+      <h1 class="section__title h2">Privacy, terms and colophon.</h1>
+    </div>
+
+    <div class="legal__body">
+      <p class="legal__back"><a class="tlink" href="index.html">Back to the site</a></p>
+
+      <article>
+        <h2 id="privacy">Privacy</h2>
+        <p>This site sets no cookies, runs no analytics and loads nothing from a third party. Everything it needs, including the typefaces and the 3D library, is served from the same folder, so no request leaves your browser for another company.</p>
+        <p>The only personal data involved is what you choose to send. If you email the studio, your message and address are used to answer you and for nothing else. There is no mailing list and no tracking pixel.</p>
+        <p>The site is a demonstration build for a placeholder studio, so there is no client data here to protect, but the practice above is the one the build is written to.</p>
+
+        <h2 id="terms">Terms</h2>
+        <p>The content is illustrative. KERN is a fictional studio, the four projects are invented, and the names and quotations from clients are placeholders written for this demonstration. Nothing here is an offer, a quotation, or a statement of a real practice's capabilities.</p>
+        <p>The code is provided as is, without warranty of any kind. You are free to read it, copy it and adapt it for your own project.</p>
+
+        <h2 id="colophon">Colophon</h2>
+        <p>Set in Inter Tight by Rasmus Andersson and Instrument Serif by Rodrigo Fuenzalida, both used under the SIL Open Font License and served from this folder rather than from a font CDN.</p>
+        <p>The 3D model in the hero is drawn live in WebGL with Three.js, used under the MIT licence. Its concrete, brass and stone materials are generated procedurally in the browser, with no texture files. The section, plan and elevation drawings are vector files drawn for this build.</p>
+        <p>Built as a static page: HTML, CSS and JavaScript with no framework, no build step and no network dependency.</p>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="foot__base" style="border-top:0;padding-top:0">
+      <p>© <span data-year>2026</span> KERN Studio ApS · demonstration build</p>
+      <div class="foot__legal">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#colophon">Colophon</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+</script>
+</body>
+</html>
