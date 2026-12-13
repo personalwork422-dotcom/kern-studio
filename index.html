@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KERN — Architecture and Design Studio, Copenhagen and Lisbon</title>
+<meta name="description" content="KERN is an architecture and design studio working between Copenhagen and Lisbon. Housing, cultural and civic buildings, from first sketch to handover.">
+<meta name="theme-color" content="#e7e2d8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KERN — Architecture and Design Studio">
+<meta property="og:description" content="Mass, light, and the space between. An architecture and design studio working between Copenhagen and Lisbon.">
+<meta property="og:image" content="assets/img/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "KERN",
+  "description": "Architecture and design studio working across housing, cultural and civic projects.",
+  "foundingDate": "2009",
+  "email": "hello@kern.studio",
+  "telephone": "+45 32 14 08 90",
+  "address": [
+    {"@type": "PostalAddress", "streetAddress": "Refshalevej 163A", "postalCode": "1432", "addressLocality": "Copenhagen", "addressCountry": "DK"},
+    {"@type": "PostalAddress", "streetAddress": "Rua da Boavista 71", "postalCode": "1200-068", "addressLocality": "Lisbon", "addressCountry": "PT"}
+  ],
+  "areaServed": ["Denmark", "Portugal", "Norway", "Germany", "United Kingdom"],
+  "knowsAbout": ["Architecture", "Interior design", "Adaptive reuse", "Masterplanning"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav" data-nav>
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="KERN, back to top">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>KERN</span>
+      <span class="brand__sub" aria-hidden="true">studio</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="#studio">Studio</a>
+      <a class="nav__link" href="#work">Work</a>
+      <a class="nav__link" href="#process">Process</a>
+      <a class="nav__link" href="#questions">Questions</a>
+      <a class="btn nav__cta" href="#contact"><span>Start a project</span></a>
+    </nav>
+
+    <button class="nav__burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span class="burger__lines" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-open="false" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <ul class="menu__list">
+    <li><a class="menu__link" href="#studio">Studio <i>01</i></a></li>
+    <li><a class="menu__link" href="#services">Services <i>02</i></a></li>
+    <li><a class="menu__link" href="#work">Work <i>03</i></a></li>
+    <li><a class="menu__link" href="#process">Process <i>04</i></a></li>
+    <li><a class="menu__link" href="#questions">Questions <i>05</i></a></li>
+  </ul>
+  <div class="menu__foot">
+    <a href="mailto:hello@kern.studio">hello@kern.studio</a>
+    <a href="tel:+4532140890">+45 32 14 08 90</a>
+    <p class="eyebrow">Copenhagen · Lisbon</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="hero__canvas-wrap">
+      <img class="hero__poster" src="assets/img/hero-poster.jpg" alt="A cantilevered architectural model in warm concrete, brass and dark stone, lit from the left." width="1600" height="1000" decoding="async">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="hero__inner container">
+      <div class="hero__meta">
+        <p class="eyebrow">Architecture &amp; design — est. 2009</p>
+        <p class="hero__model-note">Model 04 · Cantilever study, 1:50</p>
+      </div>
+
+      <div class="hero__mid">
+        <div>
+          <h1 class="display hero__headline">
+            <span class="line"><span>Mass, light,</span></span>
+            <span class="line"><span>and the <em class="serif-italic">space</em></span></span>
+            <span class="line"><span><em class="serif-italic">between.</em></span></span>
+          </h1>
+          <p class="hero__sub">KERN designs buildings that belong where they stand: housing, cultural and civic work, made to age well and to be lived in long after the photographs are taken.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#contact"><span>Start a project</span>
+              <svg class="btn__arrow" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.2"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#work"><span>Selected work</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <p class="hero__hint"><b>Drag the model</b> to rotate · click to lift it apart</p>
+        <a class="scroll-cue" href="#studio" aria-label="Scroll to the studio section">
+          <span class="scroll-cue__track" aria-hidden="true"></span>
+          <span>Scroll</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 01 STUDIO ============================== -->
+  <section class="section studio" id="studio">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__label eyebrow" data-reveal>01 — Studio</p>
+        <h2 class="section__title h2" data-reveal style="--d:80ms">A small studio with a long attention span.</h2>
+      </div>
+
+      <div class="studio__body">
+        <div class="studio__statement">
+          <p class="reveal-words" data-words>We take on few projects and stay with them from the first site visit to the last handover. <span class="serif-italic">Thirty-four</span> architects, engineers and makers, working between Copenhagen and Lisbon.</p>
+        </div>
+
+        <div class="studio__aside" data-reveal style="--d:120ms">
+          <p>Every project starts with the site: its light, its wind, its neighbours, its history. What we build is a response to those conditions rather than a signature applied to them.</p>
+          <p>That means fewer buildings, drawn more slowly, detailed by the people who designed them.</p>
+          <dl class="facts">
+            <div class="facts__row"><dt>Founded</dt><dd>2009</dd></div>
+            <div class="facts__row"><dt>Studios</dt><dd>Copenhagen · Lisbon</dd></div>
+            <div class="facts__row"><dt>People</dt><dd>34</dd></div>
+            <div class="facts__row"><dt>Completed</dt><dd>68 projects</dd></div>
+            <div class="facts__row"><dt>Building now</dt><dd>9 sites</dd></div>
+          </dl>
+        </div>
+
+        <figure class="studio__figure">
+          <div class="studio__figure-media" data-reveal="clip">
+            <img src="assets/img/studio.svg" alt="Longitudinal section drawing of the cantilever study model, showing stacked concrete floor plates, the service core and a brass crown." width="1400" height="875" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="studio__figure-note" data-reveal style="--d:140ms">
+            <p class="eyebrow">Model 04 · cantilever study</p>
+            <p class="serif-italic">Deep reveals keep the summer sun out and let the winter light in.</p>
+            <a class="tlink" href="#work">See the project</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 02 SERVICES ============================== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__label eyebrow" data-reveal>02 — What we do</p>
+        <h2 class="section__title h2" data-reveal style="--d:80ms">Four kinds of work, one standard of care.</h2>
+      </div>
+
+      <ul class="svc-list">
+        <li class="svc" data-reveal>
+          <span class="svc__no">01</span>
+          <h3 class="svc__title">Architecture</h3>
+          <p class="svc__desc">Housing, cultural and civic buildings, from feasibility and planning through to completion on site.</p>
+          <svg class="svc__arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 14L14 4M14 4H5.5M14 4v8.5" stroke="currentColor" stroke-width="1.1"/></svg>
+        </li>
+        <li class="svc" data-reveal style="--d:60ms">
+          <span class="svc__no">02</span>
+          <h3 class="svc__title">Interiors</h3>
+          <p class="svc__desc">Materials, joinery and light resolved down to the door handle, with the people who will use the rooms.</p>
+          <svg class="svc__arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 14L14 4M14 4H5.5M14 4v8.5" stroke="currentColor" stroke-width="1.1"/></svg>
+        </li>
+        <li class="svc" data-reveal style="--d:120ms">
+          <span class="svc__no">03</span>
+          <h3 class="svc__title">Adaptive reuse</h3>
+          <p class="svc__desc">Existing structures read carefully, kept where they still work, and given a second working life.</p>
+          <svg class="svc__arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 14L14 4M14 4H5.5M14 4v8.5" stroke="currentColor" stroke-width="1.1"/></svg>
+        </li>
+        <li class="svc" data-reveal style="--d:180ms">
+          <span class="svc__no">04</span>
+          <h3 class="svc__title">Masterplanning</h3>
+          <p class="svc__desc">Neighbourhoods, public space and the slow work of getting density, daylight and ground floors right.</p>
+          <svg class="svc__arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 14L14 4M14 4H5.5M14 4v8.5" stroke="currentColor" stroke-width="1.1"/></svg>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================== 03 WHY ============================== -->
+  <section class="section why" id="why">
+    <div class="container">
+      <div class="why__body">
+        <div class="why__lede">
+          <p class="eyebrow" data-reveal>03 — Why KERN</p>
+          <h2 class="h2" data-reveal style="--d:60ms">The reasons clients come back.</h2>
+          <p data-reveal style="--d:120ms">Not a longer list. Three things we do differently, and can show you on every project we have finished.</p>
+        </div>
+
+        <div class="why__points">
+          <div class="why__point" data-reveal>
+            <span class="no">01</span>
+            <div>
+              <h3>One team, start to finish</h3>
+              <p>The people who draw the building are the people who detail it and stand on site while it goes up. No handoffs, no translation loss, no architect who disappears after planning.</p>
+            </div>
+          </div>
+          <div class="why__point" data-reveal style="--d:80ms">
+            <span class="no">02</span>
+            <div>
+              <h3>Material honesty</h3>
+              <p>We specify what can be repaired, sourced within reach and left unpainted. Concrete that will weather, timber that will silver, brass that will take fingerprints and look better for it.</p>
+            </div>
+          </div>
+          <div class="why__point" data-reveal style="--d:160ms">
+            <span class="no">03</span>
+            <div>
+              <h3>Built to the budget</h3>
+              <p>Cost is a design input from the first week, not a surprise in the fortieth. We price options early, and we tell you when an idea is not worth what it costs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 04 STATS ============================== -->
+  <section class="stats" id="numbers" aria-label="The studio in numbers">
+    <div class="container">
+      <div class="stats__head">
+        <h2 data-reveal>Seventeen years of building, measured honestly.</h2>
+        <p class="eyebrow eyebrow--ink" data-reveal style="--d:80ms">04 — The studio in numbers</p>
+      </div>
+      <div class="stats__grid">
+        <div class="stat" data-reveal>
+          <p class="stat__num"><span data-count="68">0</span></p>
+          <p class="stat__label">Projects completed and in use</p>
+        </div>
+        <div class="stat" data-reveal style="--d:80ms">
+          <p class="stat__num"><span data-count="14">0</span></p>
+          <p class="stat__label">International awards</p>
+        </div>
+        <div class="stat" data-reveal style="--d:160ms">
+          <p class="stat__num"><span data-count="9">0</span></p>
+          <p class="stat__label">Countries we have built in</p>
+        </div>
+        <div class="stat" data-reveal style="--d:240ms">
+          <p class="stat__num"><span data-count="340">0</span><span class="stat__unit">k m²</span></p>
+          <p class="stat__label">Floor area delivered</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 05 WORK ============================== -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__label eyebrow" data-reveal>05 — Selected work</p>
+        <h2 class="section__title h2" data-reveal style="--d:80ms">Four buildings, four different problems.</h2>
+      </div>
+
+      <div class="work__grid">
+        <figure class="proj proj--a" data-reveal>
+          <div class="proj__media">
+            <img src="assets/img/work-nordhavn.svg" alt="North elevation drawing of Nordhavn Housing: a long brick and timber block with nine bays of balconies." width="1400" height="1050" loading="lazy" decoding="async">
+            <span class="proj__badge">Housing · 214 homes</span>
+          </div>
+          <figcaption class="proj__meta">
+            <div>
+              <p class="proj__title">Nordhavn Housing</p>
+              <p class="proj__sub">Copenhagen, Denmark — timber, brick, seawater heating</p>
+            </div>
+            <p class="proj__year">2023</p>
+          </figcaption>
+        </figure>
+
+        <figure class="proj proj--b" data-reveal style="--d:100ms">
+          <div class="proj__media">
+            <img src="assets/img/work-silt.svg" alt="Plan drawing of the Silt Pavilion: a square stone platform with four columns and a thin roof outline." width="1050" height="1400" loading="lazy" decoding="async">
+            <span class="proj__badge">Cultural · pavilion</span>
+          </div>
+          <figcaption class="proj__meta">
+            <div>
+              <p class="proj__title">Silt Pavilion</p>
+              <p class="proj__sub">Venice, Italy — a room made of one roof and four shadows</p>
+            </div>
+            <p class="proj__year">2022</p>
+          </figcaption>
+        </figure>
+
+        <figure class="proj proj--c" data-reveal>
+          <div class="proj__media">
+            <img src="assets/img/work-kalk.svg" alt="Section drawing through the Kalk Factory wall, with three new steel openings cut into existing lime-kiln masonry." width="1400" height="1050" loading="lazy" decoding="async">
+            <span class="proj__badge">Adaptive reuse · studios</span>
+          </div>
+          <figcaption class="proj__meta">
+            <div>
+              <p class="proj__title">Kalk Factory</p>
+              <p class="proj__sub">Lisbon, Portugal — a lime kiln, kept and cut open</p>
+            </div>
+            <p class="proj__year">2024</p>
+          </figcaption>
+        </figure>
+
+        <figure class="proj proj--d" data-reveal style="--d:100ms">
+          <div class="proj__media">
+            <img src="assets/img/work-vardo.svg" alt="West elevation drawing of Vardø Chapel: a tall board-marked concrete volume split by one vertical slit of light." width="1050" height="1400" loading="lazy" decoding="async">
+            <span class="proj__badge">Civic · chapel</span>
+          </div>
+          <figcaption class="proj__meta">
+            <div>
+              <p class="proj__title">Vardø Chapel</p>
+              <p class="proj__sub">Vardø, Norway — board-marked concrete above the Arctic line</p>
+            </div>
+            <p class="proj__year">2021</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="work__foot">
+        <p>Full case studies, drawings and cost data are available on request.</p>
+        <a class="tlink" href="mailto:hello@kern.studio?subject=Case%20studies">Request the portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 06 PROCESS ============================== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__label eyebrow" data-reveal>06 — How we work</p>
+        <h2 class="section__title h2" data-reveal style="--d:80ms">Five stages, and no surprises between them.</h2>
+      </div>
+
+      <div class="process__track" data-process>
+        <div class="step" style="--d:0ms">
+          <p class="step__no">01</p>
+          <h3>Listen</h3>
+          <p>Site visits, interviews, precedents. Two weeks of questions before a single line is drawn.</p>
+        </div>
+        <div class="step" style="--d:120ms">
+          <p class="step__no">02</p>
+          <h3>Sketch</h3>
+          <p>Massing options tested against daylight, cost and what the planners will actually allow.</p>
+        </div>
+        <div class="step" style="--d:240ms">
+          <p class="step__no">03</p>
+          <h3>Resolve</h3>
+          <p>Technical design, consultants, materials, and mock-ups built at full size before anything is ordered.</p>
+        </div>
+        <div class="step" style="--d:360ms">
+          <p class="step__no">04</p>
+          <h3>Build</h3>
+          <p>Weekly presence on site. Samples approved in the flesh, in the light they will live in.</p>
+        </div>
+        <div class="step" style="--d:480ms">
+          <p class="step__no">05</p>
+          <h3>Hand over</h3>
+          <p>As-built drawings, a maintenance manual, and a walkthrough a year later to see how it has settled.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 07 TESTIMONIALS ============================== -->
+  <section class="section quotes" id="clients" aria-label="What clients say">
+    <div class="container">
+      <div class="quotes__head">
+        <p class="eyebrow" data-reveal>07 — Clients</p>
+        <p class="eyebrow" data-reveal style="--d:60ms">Told to us, not written by us</p>
+      </div>
+
+      <div class="quotes__viewport" data-quotes>
+        <div class="quote" data-active="true">
+          <blockquote>They spent three weeks on the site before drawing anything. You can feel that in every room.</blockquote>
+          <p class="quote__by"><b>Marit Løvold</b> — Director, Nordhavn Housing</p>
+        </div>
+        <div class="quote" data-active="false">
+          <blockquote>A rare studio that treats the budget as part of the brief rather than an obstacle to it.</blockquote>
+          <p class="quote__by"><b>Tomás Ferreira</b> — Founder, Kalk Factory</p>
+        </div>
+        <div class="quote" data-active="false">
+          <blockquote>The building is quiet. People come in for ten minutes and stay for an hour.</blockquote>
+          <p class="quote__by"><b>Dr. Ines Haugen</b> — Chair, Vardø Chapel Trust</p>
+        </div>
+
+        <div class="quotes__side">
+          <p class="quotes__count"><span data-q-index>01</span> / <span data-q-total>03</span></p>
+          <div class="quotes__nav">
+            <button class="qbtn" type="button" data-q-prev aria-label="Previous testimonial">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M3 8l4.5-4.5M3 8l4.5 4.5" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+            <button class="qbtn" type="button" data-q-next aria-label="Next testimonial">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M13 8L8.5 3.5M13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 08 FAQ ============================== -->
+  <section class="section" id="questions">
+    <div class="container">
+      <div class="section__head">
+        <p class="section__label eyebrow" data-reveal>08 — Questions</p>
+        <h2 class="section__title h2" data-reveal style="--d:80ms">The things clients ask before the first meeting.</h2>
+      </div>
+
+      <div class="faq__body">
+        <div class="faq__intro" data-reveal>
+          <p>Something not covered? Write to <a href="mailto:hello@kern.studio">hello@kern.studio</a> and you will get a real answer from an architect, usually within two working days.</p>
+        </div>
+
+        <div class="faq__list" data-faq>
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+                <span>What size of project do you take on?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" data-open="false">
+              <div><p>Anything from a single interior of about 120 m² up to a neighbourhood of 40,000 m². Most of our work sits between 1,500 and 12,000 m². Below that scale we take on interiors where we can also handle the building envelope.</p></div>
+            </div>
+          </div>
+
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>How long does a project take?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" data-open="false">
+              <div><p>A house is typically 14 to 20 months from first sketch to handover. A cultural or civic building runs 30 to 42 months, and planning alone can take a third of that. We give you a dated programme in the first month and update it every time a decision changes it.</p></div>
+            </div>
+          </div>
+
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Do you work outside Denmark and Portugal?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" data-open="false">
+              <div><p>Yes. We have built in Norway, Germany, the UK and Spain, and we work with a local architect of record wherever the law requires one. We will tell you honestly if a project is better served by a studio nearer the site.</p></div>
+            </div>
+          </div>
+
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>How do you charge?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" data-open="false">
+              <div><p>A fixed fee per stage, agreed before the stage begins, based on the scope and the hours we expect it to take. No percentage-of-cost fees, so we are never paid more for making a building more expensive. Travel and printing are billed at cost.</p></div>
+            </div>
+          </div>
+
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                <span>Can you work with our existing architect or contractor?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" data-open="false">
+              <div><p>Often, yes. We join projects as design lead, as interior architect, or to take a scheme through technical design after another studio has set the concept. We will want to read the drawings and meet the team before we say yes.</p></div>
+            </div>
+          </div>
+
+          <div class="acc">
+            <h3>
+              <button class="acc__btn" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+                <span>Do you take on interiors only?</span>
+                <span class="acc__sign" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc__panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" data-open="false">
+              <div><p>Yes, where the shell is sound and the client is willing to let us change the light and the joinery. Interiors are not a side service here: the same team details the door handles as details the facade.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== 09 CTA ============================== -->
+  <section class="close" id="contact">
+    <div class="container close__inner">
+      <div class="close__main">
+        <p class="eyebrow eyebrow--ink" data-reveal>09 — Start a project</p>
+        <h2 data-reveal style="--d:60ms;margin-top:20px">Tell us about the <span class="serif-italic">site</span>.</h2>
+        <p class="lead" style="color:rgba(244,241,234,.72);margin-top:24px" data-reveal>A paragraph, a sketch, a survey, or just an address. We read every enquiry ourselves and reply within two working days.</p>
+        <div class="close__actions" data-reveal style="--d:120ms">
+          <a class="btn btn--light" href="mailto:hello@kern.studio?subject=New%20project"><span>hello@kern.studio</span>
+            <svg class="btn__arrow" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3v6.5" stroke="currentColor" stroke-width="1.2"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="tel:+4532140890" style="color:var(--paper);border-color:rgba(244,241,234,.28)"><span>+45 32 14 08 90</span></a>
+        </div>
+        <p class="close__fine">Studio visits by appointment · Refshalevej 163A, Copenhagen</p>
+      </div>
+      <div class="close__side" data-reveal style="--d:180ms">
+        <p>Copenhagen<br>Refshalevej 163A<br>1432 København K</p>
+        <p>Lisbon<br>Rua da Boavista 71<br>1200-068 Lisboa</p>
+        <p><a href="mailto:hello@kern.studio">hello@kern.studio</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="foot">
+  <div class="container">
+    <div class="foot__top">
+      <div class="foot__col">
+        <h3>Studio</h3>
+        <a href="#studio">About KERN</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#questions">Questions</a>
+      </div>
+      <div class="foot__col">
+        <h3>Work</h3>
+        <a href="#work">Selected projects</a>
+        <a href="mailto:hello@kern.studio?subject=Portfolio">Request portfolio</a>
+        <a href="#clients">Client words</a>
+        <a href="#numbers">The studio in numbers</a>
+      </div>
+      <div class="foot__col">
+        <h3>Contact</h3>
+        <a href="mailto:hello@kern.studio">hello@kern.studio</a>
+        <a href="tel:+4532140890">+45 32 14 08 90</a>
+        <a href="mailto:press@kern.studio">press@kern.studio</a>
+      </div>
+      <div class="foot__col">
+        <h3>Elsewhere</h3>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.archdaily.com/" target="_blank" rel="noopener noreferrer">ArchDaily</a>
+        <address>Refshalevej 163A<br>1432 København K, Denmark</address>
+      </div>
+    </div>
+
+    <p class="foot__word" aria-hidden="true">KERN</p>
+
+    <div class="foot__base">
+      <p>© <span data-year>2026</span> KERN Studio ApS · CVR 32 41 08 90</p>
+      <div class="foot__legal">
+        <a href="legal.html#privacy">Privacy</a>
+        <a href="legal.html#terms">Terms</a>
+        <a href="legal.html#colophon">Colophon</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/hero.bundle.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

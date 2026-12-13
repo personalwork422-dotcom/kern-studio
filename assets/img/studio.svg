@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 875" role="img" aria-label="Longitudinal section drawing of the cantilever study model">
+  <defs>
+    <pattern id="pc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#16150f" stroke-width="1.1" opacity="0.5"/>
+    </pattern>
+    <pattern id="pc2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#16150f" stroke-width="0.9" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="875" fill="#f4f1ea"/>
+  <line x1="120" y1="762" x2="1280" y2="762" stroke="#16150f" stroke-width="1.6"/>
+  <g stroke="#16150f" stroke-width="0.8" opacity="0.35">
+    <line x1="120" y1="782" x2="1280" y2="782"/><line x1="120" y1="802" x2="1280" y2="802"/>
+  </g>
+  <rect x="330" y="748" width="780" height="14" fill="#16150f"/>
+  <rect x="360" y="620" width="720" height="128" fill="url(#pc)" stroke="#16150f" stroke-width="1.5"/>
+  <g stroke="#16150f" stroke-width="1.5" fill="url(#pc)">
+    <rect x="370" y="566" width="700" height="26"/>
+    <rect x="382" y="486" width="700" height="26"/>
+    <rect x="394" y="406" width="700" height="26"/>
+    <rect x="406" y="326" width="700" height="26"/>
+    <rect x="418" y="246" width="700" height="26"/>
+    <rect x="430" y="166" width="700" height="26"/>
+  </g>
+  <rect x="930" y="176" width="70" height="440" fill="url(#pc2)" stroke="#16150f" stroke-width="1.4"/>
+  <rect x="900" y="140" width="240" height="14" fill="#9c4527"/>
+  <g stroke="#16150f" stroke-width="1" fill="none" opacity="0.75">
+    <path d="M470 566 L470 520 L520 520 L520 486"/>
+    <path d="M520 486 L520 440 L570 440 L570 406"/>
+    <path d="M570 406 L570 360 L620 360 L620 326"/>
+    <path d="M620 326 L620 280 L670 280 L670 246"/>
+  </g>
+  <g stroke="#16150f" stroke-width="1" opacity="0.5">
+    <line x1="360" y1="192" x2="360" y2="620"/>
+    <line x1="352" y1="192" x2="368" y2="192"/>
+  </g>
+  <g stroke="#16150f" stroke-width="0.9" opacity="0.7">
+    <line x1="290" y1="140" x2="290" y2="762"/>
+    <line x1="282" y1="140" x2="298" y2="140"/><line x1="282" y1="762" x2="298" y2="762"/>
+    <line x1="282" y1="166" x2="298" y2="166"/><line x1="282" y1="326" x2="298" y2="326"/><line x1="282" y1="486" x2="298" y2="486"/><line x1="282" y1="620" x2="298" y2="620"/>
+  </g>
+  <g fill="#16150f" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.2" opacity="0.6">
+    <text x="278" y="450" text-anchor="end" transform="rotate(-90 278 450)">21.6 M</text>
+  </g>
+  <g stroke="#16150f" stroke-width="0.8" opacity="0.65" fill="none">
+    <line x1="1080" y1="147" x2="1160" y2="112"/><line x1="1160" y1="112" x2="1250" y2="112"/>
+    <line x1="1000" y1="396" x2="1160" y2="396"/>
+    <line x1="760" y1="580" x2="900" y2="640"/>
+    <line x1="430" y1="180" x2="330" y2="130"/><line x1="330" y1="130" x2="230" y2="130"/>
+  </g>
+  <g fill="#16150f" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.3" opacity="0.7">
+    <text x="1250" y="100" text-anchor="end">BRASS CROWN, 60 MM</text>
+    <text x="1160" y="384" text-anchor="end">SERVICE CORE, CAST IN SITU</text>
+    <text x="900" y="656">FLOOR PLATES · 130 MM, STEPPING 90 MM PER LEVEL</text>
+    <text x="230" y="118" text-anchor="end">GLAZED SCREEN, FULL HEIGHT</text>
+  </g>
+  <g fill="#16150f" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2">
+    <text x="120" y="60">SECTION · CANTILEVER STUDY</text>
+    <text x="120" y="82" font-size="11" opacity="0.55" letter-spacing="1.4">1 : 50 · PHYSICAL MODEL, 1:50, TRAVERTINE AND BRASS</text>
+    <text x="1280" y="60" text-anchor="end">KERN STUDIO</text>
+    <text x="1280" y="82" text-anchor="end" font-size="11" opacity="0.55" letter-spacing="1.4">MODEL 04 · 2025</text>
+  </g>
+  <g stroke="#16150f" stroke-width="0.9" opacity="0.5">
+    <line x1="120" y1="836" x2="1280" y2="836"/>
+    <line x1="120" y1="829" x2="120" y2="843"/><line x1="1200" y1="829" x2="1200" y2="843"/><line x1="660" y1="829" x2="660" y2="843"/>
+  </g>
+  <g fill="#16150f" font-size="10" font-family="Helvetica, Arial, sans-serif" letter-spacing="1.3" opacity="0.6">
+    <text x="120" y="862">0</text><text x="660" y="862" text-anchor="middle">5 M</text><text x="1200" y="862" text-anchor="end">10 M</text>
+  </g>
+</svg>
